@@ -1,0 +1,107 @@
+/**
+ * edgarlima.dev front client. The frontend part of edgarlima.dev
+ * Copyright (C) 2026  Edgar Lima
+ * 
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU Affero General Public License as published
+ * by the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ * 
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU Affero General Public License for more details.
+ * 
+ * You should have received a copy of the GNU Affero General Public License
+ * along with this program.  If not, see <https://www.gnu.org/licenses/>.
+**/
+
+@import url(../../../assets/font/montserrat.css);
+@import url(../../../assets/font/roboto-condensed.css);
+
+.identity {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+
+	width: 100%;
+	height: calc(100vh - 40px);
+	margin-bottom: 80px;
+
+	text-align: right;
+
+	& h1,
+	& h2 {
+		font-weight: 100;
+		user-select: none;
+	}
+
+	& h1 {
+		font-family: 'Montserrat';
+		font-size: 12em;
+		margin: 0;
+	}
+
+	& h2 {
+		font-family: 'Roboto Condensed';
+		font-size: 4em;
+		margin: 0;
+	}
+}
+
+@media screen and (max-width: 1400px) {
+	.identity {
+		& h1 {
+			font-size: 10em;
+		}
+		& h2 {
+			font-size: 3.8em;
+		}
+	}
+}
+
+@media screen and (max-width: 1200px) {
+	.identity {
+		& h1 {
+			font-size: 8em;
+		}
+		& h2 {
+			font-size: 3.2em;
+		}
+	}
+}
+
+@media screen and (max-width: 1000px) {
+	.identity {
+		& h1 {
+			font-size: 6em;
+		}
+		& h2 {
+			font-size: 2.4em;
+		}
+	}
+}
+
+@media screen and (max-width: 800px) {
+	.identity {
+		height: calc(100vh - 80px);
+
+		& h1 {
+			font-size: 4em;
+		}
+		& h2 {
+			font-size: 2em;
+		}
+	}
+}
+
+@media screen and (max-width: 400px) {
+	.identity {
+		& h1 {
+			font-size: 3.4em;
+		}
+		& h2 {
+			font-size: 1.6em;
+		}
+	}
+}

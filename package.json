@@ -1,35 +1,38 @@
 {
   "name": "rs-web-client",
-  "version": "0.1.0",
   "private": true,
   "types": "src/types/index.d.ts",
   "scripts": {
-    "dev": "next dev --turbopack",
-    "prebuild": "next telemetry disable",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "build": "bunx --bun react-router build",
+    "dev": "bunx --bun react-router dev",
+    "start": "bunx --bun react-router-serve ./build/server/index.js",
+    "typecheck": "bunx --bun react-router typegen && tsc"
   },
   "dependencies": {
-    "@formatjs/intl-localematcher": "^0.8.8",
-    "@mdx-js/loader": "^3.1.1",
-    "@mdx-js/react": "^3.1.1",
-    "@next/mdx": "^16.2.6",
-    "@types/mdx": "^2.0.13",
-    "framer-motion": "^12.38.0",
-    "mdx": "^0.3.1",
-    "negotiator": "^1.0.0",
-    "next": "^16.2.6",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6",
-    "react-type-animation": "^3.2.0",
-    "sharp": "^0.34.5"
+    "@formatjs/intl-localematcher": "^0.9.0",
+    "@react-router/serve": "^8.5.0",
+    "motion": "^13.5.1",
+    "negotiator": "^1.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "react-router": "^8.5.0",
+    "remark-gfm": "^4.0.1",
+    "ua-parser-js": "^2.0.10"
   },
   "devDependencies": {
-    "@types/negotiator": "^0.6.4",
-    "@types/node": "^25.8.0",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "typescript": "^6.0.3"
+    "@react-router/dev": "^8.5.0",
+    "@types/negotiator": "^0.6.5",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "@vitejs/plugin-rsc": "^0.5.38",
+    "vite": "^8.3.5"
+  },
+  "module": "src/index.ts",
+  "type": "module",
+  "peerDependencies": {
+    "typescript": "^5.9.3"
   }
 }
