@@ -1,6 +1,6 @@
 /**
- * robotoskunk.com front client. The frontend part of robotoskunk.com
- * Copyright (C) 2024  Edgar Lima (RobotoSkunk)
+ * edgarlima.dev front client. The frontend part of edgarlima.dev
+ * Copyright (C) 2024  Edgar Lima
  * 
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published
@@ -47,7 +47,6 @@ export default [
 	`Do you like skunks?`,
 	`Skunks are cute!`,
 	`Microsoft is a microwave, but soft`,
-	`What is Roboto in RobotoSkunk?`,
 	`Microwaves... BUT SWORDS`,
 	`zxcvbn`,
 	`Do you want to build a snowman?`,

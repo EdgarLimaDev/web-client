@@ -1,6 +1,6 @@
 /**
- * robotoskunk.com front client. The frontend part of robotoskunk.com
- * Copyright (C) 2026  Edgar Lima (RobotoSkunk)
+ * edgarlima.dev front client. The frontend part of edgarlima.dev
+ * Copyright (C) 2026  Edgar Lima
  * 
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published
@@ -16,8 +16,41 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
 **/
 
+import type {
+	Route,
+} from './+types/index';
 
-export default function Page()
+type Blog = {
+	id: number;
+	lang: string;
+	title: string;
+	description: string;
+	created_at: number;
+};
+
+export default function Page({ loaderData }: Route.ComponentProps)
 {
-	return (<></>);
+	return (<>
+		<title>Blog</title>
+		<meta name='description' content=''/>
+
+		<h1>Blog</h1>
+
+		{ loaderData.map((blog, i) =>
+		(
+			<article key={ i }>
+				<h2>{ blog.title }</h2>
+				<p>{ blog.description }</p>
+				<p>{ new Date(blog.created_at).toISOString().split('T')[0] }</p>
+			</article>
+		)) }
+	</>);
+}
+
+export async function loader({ params }: Route.LoaderArgs)
+{
+	const response = await fetch(`${process.env.VITE_INTERNAL_API}/blogs/${params.lang}`);
+	const json = await response.json() as Blog[];
+
+	return json;
 }

@@ -1,6 +1,6 @@
 /**
- * robotoskunk.com front client. The frontend part of robotoskunk.com
- * Copyright (C) 2026  Edgar Lima (RobotoSkunk)
+ * edgarlima.dev front client. The frontend part of edgarlima.dev
+ * Copyright (C) 2026  Edgar Lima
  * 
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published

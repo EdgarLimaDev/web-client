@@ -1,6 +1,6 @@
 /**
- * robotoskunk.com front client. The frontend part of robotoskunk.com
- * Copyright (C) 2026  Edgar Lima (RobotoSkunk)
+ * edgarlima.dev front client. The frontend part of edgarlima.dev
+ * Copyright (C) 2026  Edgar Lima
  * 
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published
@@ -164,7 +164,7 @@ export default function Footer({
 					{ i18n.copyright({ year: new Date().getFullYear() }) }
 					{ ' ' }
 					<a
-						href={ `https://github.com/RobotoSkunk/rs-web-client/commit/${GIT_COMMIT_HASH}` }
+						href={ `https://github.com/EdgarLimaDev/rs-web-client/commit/${GIT_COMMIT_HASH}` }
 						target='_blank'
 						rel='noreferrer noopener'
 					>

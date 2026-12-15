@@ -1,6 +1,6 @@
 /**
- * robotoskunk.com front client. The frontend part of robotoskunk.com
- * Copyright (C) 2026  Edgar Lima (RobotoSkunk)
+ * edgarlima.dev front client. The frontend part of edgarlima.dev
+ * Copyright (C) 2026  Edgar Lima
  * 
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published
@@ -56,9 +56,6 @@ export default function Layout({
 			<head>
 				<meta charSet='utf-8'/>
 				<meta name='viewport' content='width=device-width, initial-scale=1'/>
-
-				<link rel='me' href='https://mastodon.social/@RobotoSkunk'/>
-				<link rel='me' href='https://wetdry.world/@RobotoSkunk'/>
 
 				<Links nonce={ nonce }/>
 			</head>

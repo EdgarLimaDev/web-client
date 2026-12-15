@@ -1,6 +1,6 @@
-# robotoskunk.com - Web Client
+# edgarlima.dev - Web Client
 This is the web client of my personal website
-[robotoskunk.com](https://robotoskunk.com) made with React.js.
+[edgarlima.dev](https://edgarlima.dev) made with React.js.
 
 ## Installation
 <pre>

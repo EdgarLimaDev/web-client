@@ -1,6 +1,6 @@
 /**
- * robotoskunk.com front client. The frontend part of robotoskunk.com
- * Copyright (C) 2024  Edgar Lima (RobotoSkunk)
+ * edgarlima.dev front client. The frontend part of edgarlima.dev
+ * Copyright (C) 2024  Edgar Lima
  * 
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published
@@ -85,7 +85,7 @@ export default [
 	'https://www.youtube.com/watch?v=AQbNJ9lA4yU',
 	'https://www.youtube.com/watch?v=b89CnP0Iq30',
 	'https://www.youtube.com/watch?v=WIRK_pGdIdA',
-	'https://robotoskunk.com/teapot',
+	'https://edgarlima.dev/teapot',
 	'https://www.youtube.com/watch?v=SChnJDfmrSU',
 	'https://www.youtube.com/watch?v=Ffx56ZqZoIM&t=19224s',
 	'https://gdcolon.com/furry',
